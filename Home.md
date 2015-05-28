@@ -1,1 +1,1 @@
-Welcome to the CustomizedWidgets wiki!
+Welcome to the Widget-Plugins wiki!
