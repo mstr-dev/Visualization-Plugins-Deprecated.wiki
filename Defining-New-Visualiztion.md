@@ -17,6 +17,8 @@ This is an abstract list of steps to perform.
 3.  Create stylecatalog.xml in `{web folder}/plugins/{plugin}/WEB-INF/xml`, in stylecatalog define style for rendering visualization,
 4.  Create visualizations.xml in `{web folder}/plugins/{plugin}/WEB-INF/xml/config` and define new visualization  in it.
 
+###Template
+Attached plugin “MstrVisTemplate“ contains bare minimum required to define new mojo visualization, This plugin will not render any data, just simple text: ‘Empty text’. This plugin shows what is required by Microstrategy platform to create new  Visualization and relation between files and parameters.
 
 | File name | location | Description |
 |-----------|----------|-------------|
