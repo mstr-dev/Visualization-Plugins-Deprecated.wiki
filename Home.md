@@ -23,4 +23,4 @@ Steps to share:
 
 ###More Resources
 * [Define a New Visualization](https://github.com/mstr-dev/Visualization-Plugins/wiki/Defining-a-New-Visualiztion)
-* [Enable Tooltips in Custom Visualizations](https://github.com/mstr-dev/Visualization-Plugins/wiki/Tooltips-in-Custom-Visualizations)
+* [Enable Tooltips in Custom Visualizations](https://github.com/mstr-dev/Visualization-Plugins/wiki/Enable-Tooltips-in-Custom-Visualizations)
