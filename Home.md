@@ -1,1 +1,1 @@
-Welcome to the Widget-Plugins wiki!
+Welcome to the Visualization-Plugins wiki!
