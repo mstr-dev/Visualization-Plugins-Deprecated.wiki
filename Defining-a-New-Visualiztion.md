@@ -1,4 +1,4 @@
-###How it works
+###How It Works
 General process of rendering visualization can be split into 2 parts:
 
 1.  Server side - Java  
@@ -9,7 +9,7 @@ General process of rendering visualization can be split into 2 parts:
     1. controls actions on visualization.
 
 
-###Required steps
+###Required Steps
 This is an abstract list of steps to perform.
 
 1.  As standard, create plugin folder under `{Web Folder}/plugins`
