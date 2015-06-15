@@ -1,6 +1,3 @@
-# How to Enable Tooltips in Custom Visualizations
-
-
 Tooltips are small overlays that present data details. Here, we recommend several easy and customizable ways that can provide tooltips.
 
 ### Default Browser Tooltips
