@@ -21,4 +21,6 @@ Steps to share:
 2. Add your visualization or fix issues.
 3. Send a pull request.
 
-For more info, please refer to the [Wiki Site](https://github.com/mstr-dev/Visualization-Plugins/wiki).
+###More Resources
+* [Define a New Visualization](https://github.com/mstr-dev/Visualization-Plugins/wiki/Defining-a-New-Visualiztion)
+* [Tooltips in Custom Visualizations](https://github.com/mstr-dev/Visualization-Plugins/wiki/Tooltips-in-Custom-Visualizations)
