@@ -30,7 +30,11 @@ Attached plugin “MstrVisTemplate“ contains bare minimum required to define n
 
 ###Tips
 Here are some tips to create a good custom visualization.
+
 * Make sure the 3rd party library used is hosted by HTTPs server. So your visualization can be compatible with both HTTP Web server and HTTPs Web server.
+
 * Use "Arial" as the font for the text in the custom visualizations. In MicroStrategy Web and Desktop, the "Arial" is the default font in most cases. It would be consistent to use "Arial" as the font.
+
 * Verify the custom visualizations in IE/Chrome/Safari/etc. In order to have a good quality and friendly user experience, it is suggested to test the visualization in different Web browsers to rule out the browser specific issues.
+
 * Provide preview and introduction for the custom visualizations. With them, the user can understand the custom visualization quickly and apply it easily.  
