@@ -23,4 +23,6 @@ Steps to share:
 
 ###More Resources
 * [Define a New Visualization](https://github.com/mstr-dev/Visualization-Plugins/wiki/Defining-a-New-Visualiztion)
-* [Enable Tooltips in Custom Visualizations](https://github.com/mstr-dev/Visualization-Plugins/wiki/Enable-Tooltips-in-Custom-Visualizations)
+* [Tip: Adding a label to the Visualization](https://github.com/mstr-dev/Visualization-Plugins/wiki/Tip:-Adding-a-label-to-the-Visualization)
+* [Tip: Enable Tooltips in Custom Visualizations](https://github.com/mstr-dev/Visualization-Plugins/wiki/Tip:-Enable-Tooltips-in-Custom-Visualizations)
+* [API documentation](https://lw.microstrategy.com/msdz/MSDL/10/docs/DevLib/sdk_viz_HTML5/index.html)
