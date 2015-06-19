@@ -29,3 +29,4 @@ For all the Custom Visualizations submitted to this GitHub Repository, we assume
 * [Tip: Adding a label to the Visualization](https://github.com/mstr-dev/Visualization-Plugins/wiki/Tip:-Adding-a-label-to-the-Visualization)
 * [Tip: Enable Tooltips in Custom Visualizations](https://github.com/mstr-dev/Visualization-Plugins/wiki/Tip:-Enable-Tooltips-in-Custom-Visualizations)
 * [API documentation](https://lw.microstrategy.com/msdz/MSDL/10/docs/DevLib/sdk_viz_HTML5/index.html)
+* [Visualization Submission Check List](https://github.com/mstr-dev/Visualization-Plugins/wiki/Visualization-Submission-Check-List)
