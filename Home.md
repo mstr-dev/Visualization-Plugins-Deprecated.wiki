@@ -24,6 +24,10 @@ Steps to share:
 ###License of Visualizations
 For all the Custom Visualizations submitted to this GitHub Repository, we assume that they are aligned to the open source principle and allowed to share to the MSTR community. If you have a specific license statement, please put it at the begining of your Visualization Java Script code. 
 
+###About MicroStrategy Versions
+* [Repo for Viz customized for MicroStrategy 10](https://github.com/mstr-dev/Visualization-Plugins/tree/master)
+* [Repo for Viz customized for MicroStrategy 9.4.1](https://github.com/mstr-dev/Visualization-Plugins/tree/9.4.1)
+
 ###More Resources
 * [Define a New Visualization](https://github.com/mstr-dev/Visualization-Plugins/wiki/Defining-a-New-Visualiztion)
 * [Tip: Adding a label to the Visualization](https://github.com/mstr-dev/Visualization-Plugins/wiki/Tip:-Adding-a-label-to-the-Visualization)
