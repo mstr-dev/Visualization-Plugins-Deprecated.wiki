@@ -1,6 +1,7 @@
 We welcome visualization submissions from any developers. However, in order to launch a valid visualization and share with the MSTR Community, we proposed the following check list. If your visualization meet the following requirements, it shall pass our internal evaluation successfully. Looking forward to your submission!
 
 Basic:
+
 1.	The visualization code is safe and without any Viruses or Trojans.
 2.	The visualization follows the visualization API and integrates with MicroStrategy 10 well.
 3.	The visualization has basic function and can function well when following the Readme guidance.
@@ -12,6 +13,7 @@ Basic:
 9.	There are no critical issues found during in-house testing.
 
 Advanced:
+
 1.	The visualization can support interactivity such as Filtering/Highlighting/Tooltips.
 2.	The visualization can work on both ASP/JSP web server.
 3.	The visualization can work well in multiple browsers, such as Safari/IE/Chrome.
